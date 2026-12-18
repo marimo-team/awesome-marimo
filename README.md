@@ -98,6 +98,7 @@ _Have a project or resource you'd like to add? Submit a [pull request](https://g
 - [llmwiki-marimo](https://github.com/Clod/llmwiki-marimo) - A local-first implementation of Karpathy's LLM-Wiki pattern, with marimo apps as the entire UI (ingest PDFs into an interlinked wiki, browse it, chat with cited answers).
 - [puppy](https://github.com/liquidcarbon/puppy) - A Python project manager, with support for marimo.
 - [marimo-pixi-starter-template](https://github.com/Hofer-Julian/marimo-pixi-starter-template) - A starter template for marimo notebooks using pixi for dependency and project management.
+- [Can you trust this release update?](https://molab.marimo.io/github/hermes-labs-ai/hermeneutic/blob/main/examples/draft_review.py/wasm) - Edit a release note in marimo to see why an unsupported deployment claim can pass a wording check.
 
 ## Media
 
