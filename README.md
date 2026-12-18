@@ -98,6 +98,7 @@ _Have a project or resource you'd like to add? Submit a [pull request](https://g
 - [llmwiki-marimo](https://github.com/Clod/llmwiki-marimo) - A local-first implementation of Karpathy's LLM-Wiki pattern, with marimo apps as the entire UI (ingest PDFs into an interlinked wiki, browse it, chat with cited answers).
 - [puppy](https://github.com/liquidcarbon/puppy) - A Python project manager, with support for marimo.
 - [marimo-pixi-starter-template](https://github.com/Hofer-Julian/marimo-pixi-starter-template) - A starter template for marimo notebooks using pixi for dependency and project management.
+- [Basketball score review](https://github.com/JacobiusMakes/parlayapi-notebooks/tree/main/labs/basketball-score-review) - Explore how overtime, scoring corrections and missing periods change a player-points report in a reactive basketball notebook.
 
 ## Media
 
