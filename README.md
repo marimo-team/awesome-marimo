@@ -85,6 +85,7 @@ _Have a project or resource you'd like to add? Submit a [pull request](https://g
 - [modraw](https://github.com/koaning/modraw) - Widgets built on top of [tldraw](https://www.tldraw.com/) that allow you to draw.
 - [wigglystuff](https://github.com/koaning/wigglystuff) - Creative widgets for explorable explanations.
 - [marimo-scipy-utils](https://github.com/hbmartin/marimo-scipy-utils) - Utility functions for creating interactive marimo components with SciPy distributions.
+- [marimo-plandalf](https://github.com/plandalf/marimo-plandalf) - Show a Buy button, checkout or deadline timer in notebooks served as apps.
 
 ## Projects Using marimo
 
